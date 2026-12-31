@@ -19,3 +19,36 @@ This repository contains my practical work for the Digital Signal Processing lab
 ### Student Information
 - Module Code: COU07506
 - Laboratory: Digital Signal Processing
+
+
+
+## Week 2 Laboratory
+
+### Lab 1A: Sampling, Aliasing and Quantization
+
+This laboratory covers the following activities:
+
+- Aliasing of sinusoidal signals.
+- Hearing aliasing in audio signals.
+- Implementing a uniform quantizer.
+- Verifying the 6 dB-per-bit rule.
+- Quantizing voice recordings using 4-bit, 8-bit and 12-bit levels.
+
+### Tools Used
+
+- Python
+- Google Colab
+- NumPy
+- Matplotlib
+- SciPy
+
+### Learning Outcomes
+
+- Understand sampling and aliasing.
+- Understand anti-aliasing filters.
+- Implement uniform quantization.
+- Calculate and analyze SQNR.
+
+### Laboratory Notebook
+
+COU07506_WEEK02_240647474674.ipynb

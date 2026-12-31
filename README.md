@@ -52,3 +52,25 @@ This laboratory covers the following activities:
 ### Laboratory Notebook
 
 COU07506_WEEK02_240647474674.ipynb
+
+
+
+## Week 3 Laboratory
+
+### Lab 1B: Convolution, Correlation and Difference Equations
+
+This laboratory covers:
+- Linear convolution of discrete-time signals.
+- Cross-correlation of signals.
+- Implementation of difference equations using Python.
+- Analysis and plotting of DSP signals.
+
+**Tools Used:**
+- Python
+- Google Colab
+- NumPy
+- Matplotlib
+- SciPy
+
+**Laboratory Notebook:**
+COU07506_WEEK03_240647474674.ipynb

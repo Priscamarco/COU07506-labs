@@ -22,6 +22,41 @@ This repository contains my practical work for the Digital Signal Processing lab
 
 
 
+## Week 4 Laboratory
+
+### Lab 2: Digital Filters — Pole-Zero Analysis and Resonators
+
+This laboratory covers:
+
+- Understanding poles and zeros of digital filters.
+- Plotting pole-zero diagrams.
+- Analysing the frequency response of digital filters.
+- Checking the stability of digital systems.
+- Designing and testing a resonator.
+- Observing how digital filters affect signals.
+
+### Tools Used
+
+- Python
+- Google Colab
+- NumPy
+- Matplotlib
+- SciPy
+
+### Learning Outcomes
+
+- Understand poles and zeros.
+- Interpret pole-zero plots.
+- Analyse frequency responses.
+- Determine the stability of digital filters.
+- Design a simple resonator using Python.
+
+### Laboratory Notebook
+
+COU07506_WEEK04_240647474674.ipynb
+
+
+
 ## Week 2 Laboratory
 
 ### Lab 1A: Sampling, Aliasing and Quantization

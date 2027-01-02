@@ -146,4 +146,49 @@ I checked the results by running the Python code in Google Colab and examining t
 I have reviewed the work and I understand the code and results.
 **Laboratory Notebook:**
 COU07506_WEEK06_240647474674.ipynb
+## Week 7 Laboratory
+
+### Lab 4A: FIR Filter Design
+
+This laboratory covers:
+
+- Design of FIR filters using the window method.
+- Comparison of rectangular, Hann, Hamming and Blackman windows.
+- Design and verification of FIR filters using Python and SciPy.
+- Comparison of Hamming, Kaiser and Parks–McClellan filter design methods.
+- Analysis of linear phase and group delay.
+- Filtering a voice recording to remove 2.5 kHz noise.
+- Comparison of audio spectrograms before and after filtering.
+
+**Tools Used:**
+
+- Python
+- Google Colab
+- NumPy
+- Matplotlib
+- SciPy
+- IPython Audio
+
+**Laboratory Tasks:**
+
+- Task 7.1: Window design from first principles.
+- Task 7.2: Effect of the window and filter length.
+- Task 7.3: FIR filter design to meet specifications.
+- Task 7.4: Linear phase and group delay.
+- Task 7.5: Filtering a real audio signal.
+
+**Key Results:**
+
+- Designed and compared FIR filters using different window functions.
+- Hamming filter: 57 taps.
+- Kaiser filter: 48 taps.
+- Parks–McClellan filter: 43 taps.
+- Measured group delay: 21 samples.
+- Group delay in milliseconds: 2.625 ms.
+- Successfully reduced the added 2.5 kHz noise from the voice recording.
+
+**Laboratory Notebook:**
+
+COU07506_Week07_240647474674.ipynb
+
 

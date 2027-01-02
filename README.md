@@ -109,3 +109,26 @@ This laboratory covers:
 
 **Laboratory Notebook:**
 COU07506_WEEK03_240647474674.ipynb
+
+
+## Week 5 Laboratory
+
+### Lab 2: Implementing the FFT
+
+This laboratory covers:
+- Understanding the Discrete Fourier Transform (DFT).
+- Implementing the Fast Fourier Transform (FFT).
+- Comparing direct DFT and FFT methods.
+- Applying zero-padding.
+- Performing fast convolution using FFT.
+
+**Tools Used:**
+- Python
+- Google Colab
+- NumPy
+- Matplotlib
+- SciPy
+
+**Laboratory Notebook:**
+COU07506_WEEK05_240647474674.ipynb
+

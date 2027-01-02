@@ -132,3 +132,18 @@ This laboratory covers:
 **Laboratory Notebook:**
 COU07506_WEEK05_240647474674.ipynb
 
+
+## Week 6 Laboratory
+
+AI-Use Statement
+
+I used ChatGPT as an AI assistant during Week 6 laboratory activities.
+
+ChatGPT helped me understand spectral analysis, debug Python errors, and understand the code used in Tasks 6.1 to 6.5.
+
+I checked the results by running the Python code in Google Colab and examining the generated graphs and numerical outputs.
+
+I have reviewed the work and I understand the code and results.
+**Laboratory Notebook:**
+COU07506_WEEK06_240647474674.ipynb
+
